@@ -1,0 +1,6 @@
+{
+  "nominal_cycles_mean_anomaly_score": 0.2955,
+  "failing_cycles_mean_anomaly_score": 0.993,
+  "anomaly_detection_rate_at_failure": 1.0,
+  "false_alarm_rate_on_nominal": 0.07
+}

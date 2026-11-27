@@ -1,0 +1,45 @@
+{
+  "dataset": "NASA C-MAPSS FD001 (Turbofan Engine Degradation)",
+  "test_units_count": 100,
+  "total_test_cycles": 13096,
+  "comparison": {
+    "linear_baseline": {
+      "name": "Linear Baseline (Ridge + Logistic)",
+      "rul_rmse": 15.482,
+      "rul_mae": 12.681,
+      "nasa_score": 360.39,
+      "failure_roc_auc": 0.9995,
+      "failure_f1": 0.9362
+    },
+    "random_forest": {
+      "name": "Random Forest Ensemble",
+      "rul_rmse": 19.054,
+      "rul_mae": 13.337,
+      "nasa_score": 1182.37,
+      "failure_roc_auc": 0.9925,
+      "failure_f1": 0.8444
+    },
+    "xgboost": {
+      "name": "XGBoost Gradient Boosting",
+      "rul_rmse": 16.568,
+      "rul_mae": 12.263,
+      "nasa_score": 666.33,
+      "failure_roc_auc": 0.9936,
+      "failure_f1": 0.8444,
+      "full_trajectory_rmse": 15.46
+    },
+    "lstm": {
+      "name": "PyTorch Deep Time-Series LSTM",
+      "rul_rmse": 16.029,
+      "rul_mae": 12.031,
+      "nasa_score": 427.8,
+      "failure_roc_auc": 0.9936,
+      "failure_f1": 0.8444
+    }
+  },
+  "anomaly_detection": {
+    "model": "Unsupervised Isolation Forest",
+    "threshold": 0.6,
+    "total_test_anomalies_detected": 1130
+  }
+}

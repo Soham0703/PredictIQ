@@ -1,0 +1,32 @@
+{
+  "lstm_regressor": {
+    "val": {
+      "rmse": 13.042,
+      "mae": 9.109,
+      "r2": 0.9002,
+      "nasa_score": 11824.33
+    },
+    "test_last_cycle": {
+      "rmse": 16.029,
+      "mae": 12.031,
+      "r2": 0.84,
+      "nasa_score": 427.8
+    }
+  },
+  "lstm_classifier": {
+    "val": {
+      "roc_auc": 0.9979,
+      "accuracy": 0.9777,
+      "precision": 0.9727,
+      "recall": 0.8629,
+      "f1_score": 0.9145
+    },
+    "test_last_cycle": {
+      "roc_auc": 0.9936,
+      "accuracy": 0.93,
+      "precision": 0.95,
+      "recall": 0.76,
+      "f1_score": 0.8444
+    }
+  }
+}

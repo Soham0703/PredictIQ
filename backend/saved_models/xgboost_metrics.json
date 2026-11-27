@@ -1,0 +1,114 @@
+{
+  "xgboost_regressor": {
+    "val": {
+      "rmse": 17.193,
+      "mae": 12.858,
+      "r2": 0.8265,
+      "nasa_score": 27838.14
+    },
+    "test_last_cycle": {
+      "rmse": 16.568,
+      "mae": 12.263,
+      "r2": 0.8291,
+      "nasa_score": 666.33
+    }
+  },
+  "xgboost_classifier": {
+    "val": {
+      "roc_auc": 0.9933,
+      "accuracy": 0.9724,
+      "precision": 0.9106,
+      "recall": 0.8871,
+      "f1_score": 0.8987
+    },
+    "test_last_cycle": {
+      "roc_auc": 0.9936,
+      "accuracy": 0.93,
+      "precision": 0.95,
+      "recall": 0.76,
+      "f1_score": 0.8444
+    }
+  },
+  "top_features": [
+    {
+      "feature": "s_4_mean_5",
+      "importance": 0.24825
+    },
+    {
+      "feature": "s_3_mean_15",
+      "importance": 0.11117
+    },
+    {
+      "feature": "s_11_mean_5",
+      "importance": 0.09596
+    },
+    {
+      "feature": "s_2_mean_15",
+      "importance": 0.08898
+    },
+    {
+      "feature": "s_15_mean_5",
+      "importance": 0.05798
+    },
+    {
+      "feature": "s_21_mean_5",
+      "importance": 0.03635
+    },
+    {
+      "feature": "s_9_mean_5",
+      "importance": 0.02555
+    },
+    {
+      "feature": "s_4_max_5",
+      "importance": 0.02164
+    },
+    {
+      "feature": "s_2_mean_5",
+      "importance": 0.01248
+    },
+    {
+      "feature": "s_9_max_30",
+      "importance": 0.01184
+    },
+    {
+      "feature": "s_15_mean_30",
+      "importance": 0.00991
+    },
+    {
+      "feature": "s_20_mean_5",
+      "importance": 0.00894
+    },
+    {
+      "feature": "s_9_min_5",
+      "importance": 0.00856
+    },
+    {
+      "feature": "s_20_min_15",
+      "importance": 0.00802
+    },
+    {
+      "feature": "s_15_mean_15",
+      "importance": 0.00791
+    },
+    {
+      "feature": "s_7_min_15",
+      "importance": 0.00777
+    },
+    {
+      "feature": "s_12_mean_5",
+      "importance": 0.00682
+    },
+    {
+      "feature": "s_14_max_30",
+      "importance": 0.00654
+    },
+    {
+      "feature": "s_17_mean_15",
+      "importance": 0.00637
+    },
+    {
+      "feature": "s_4_max_15",
+      "importance": 0.00553
+    }
+  ]
+}
