@@ -1,15 +1,17 @@
-# Multi-stage build for React frontend
+
+# Build stage
 FROM node:20-alpine AS builder
 
 WORKDIR /app
 
-COPY frontend/package.json ./
-RUN npm install
-
 COPY frontend/ ./
+
+# Reinstall dependencies inside Linux
+RUN rm -rf node_modules && npm install
+
 RUN npm run build
 
-# Nginx production serving stage
+# Production stage
 FROM nginx:alpine
 
 COPY --from=builder /app/dist /usr/share/nginx/html
